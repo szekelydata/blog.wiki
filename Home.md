@@ -1,7 +1,5 @@
 [SZÉKELYDATA](http://csaladenes.egologo.ro/)
-========
-[![Székelydata](http://szekelydata.csaladen.es/header.jpg "Optional title")](http://csaladenes.egologo.ro/)  
-  
+======== 
 Ez a kódtár mappákba rendezve tartalmaz mindent amire szükséged lehet, hogy reprodukáld a bejegyzésekben beumutatottakat. 
 Látogasd meg a blogot [itt](http://csaladenes.egologo.ro/). 
 A munkamenet általában a következő:
