@@ -1,4 +1,4 @@
-[SZÉKELYDATA](http://csaladenes.egologo.ro/)
+[SZÉKELYDATA WIKI](https://github.com/csaladenes/szekelydata/wiki)
 ======== 
 Ez a kódtár mappákba rendezve tartalmaz mindent amire szükséged lehet, hogy reprodukáld a bejegyzésekben beumutatottakat. 
 Látogasd meg a blogot [itt](http://csaladenes.egologo.ro/). 
