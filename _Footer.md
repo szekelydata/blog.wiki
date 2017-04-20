@@ -1,0 +1,1 @@
+[![Székelydata](http://szekelydata.csaladen.es/header.jpg "Székelydata")](http://csaladenes.egologo.ro/)
