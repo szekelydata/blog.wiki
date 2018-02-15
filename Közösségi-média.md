@@ -10,7 +10,7 @@
 <td><img height="30" src="https://cdn0.iconfinder.com/data/icons/social-media-square-4/1024/tumblr-128.png"></td><td><a href="https://www.tumblr.com/blog/szekleydata">Tumblr</a></td><td> szekelydata.csaladen.es/social/tumblr</td></tr><tr>
 <td><img height="30" src="https://cdn2.iconfinder.com/data/icons/social-icons-color/512/reddit-128.png"></td><td><a href="https://www.reddit.com/domain/csaladenes.egologo.ro/">Reddit</a></td><td> szekelydata.csaladen.es/social/reddit</td></tr><tr>
 <tr><td colspan="3"><b>Személyes oldalak</b></td></tr><tr>
-<td><img height="30" src="http://csaladen.es/favicon.ico"></td><td><a href="http://csaladen.es/">Csala Dénes personal</a></td><td> csaladen.es</td></tr><tr>
+<td><img height="30" src="https://www.csaladen.es/favicon.ico"></td><td><a href="http://csaladen.es/">Csala Dénes personal</a></td><td> csaladen.es</td></tr><tr>
 <td><img height="30" src="http://blog.csaladen.es/favicon.ico"></td><td><a href="http://csaladenes.com/">Try something new. Everyday.</a></td><td> csaladenes.com</td></tr><tr>
 <td><img height="30" src="https://cdn0.iconfinder.com/data/icons/social-media-square-4/1024/facebook-128.png"></td><td><a href="https://www.facebook.com/csaladenes/">Facebook personal</a></td><td> szekelydata.csaladen.es/social/facebookp</td></tr><tr>
 <td><img height="30" src="https://cdn0.iconfinder.com/data/icons/social-media-square-4/1024/g-128.png"></td><td><a href="https://plus.google.com/u/0/100943737036023614165">Google Plus personal</a></td><td> szekelydata.csaladen.es/social/g+p</td></tr><tr>
